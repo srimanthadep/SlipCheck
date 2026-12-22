@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SlipCheck · Compare receipts</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><strong><span>✓</span> SlipCheck</strong><small>● &nbsp; Offline · INR</small></div></header>
+<main>
+<section class="intro"><div><h1>Check a receipt</h1><p>Pair the printed items. Enter zero quantity for a missing item.</p></div>
+<label>Start with <select id="sample"><option>Example · Stationery</option><option>Example · Exact match</option><option>Example · Hidden differences</option><option>Blank comparison</option></select></label></section>
+<div class="layout"><section class="sheet">
+<div class="top"><h2>Line items</h2><button id="add">＋ Add item</button></div>
+<div class="grid headings"><b>Item</b><b>Invoice</b><b>Receipt</b></div>
+<div id="rows"></div>
+<div class="adjust" id="adjust"><h2>Printed amounts</h2><b>Invoice</b><b>Receipt</b></div>
+</section>
+<aside><div id="summary" aria-live="polite"></div>
+<button id="save">Download report ↓</button></aside></div>
+<footer>Amounts in rupees. Enter prices before separate taxes and discounts. Inputs stay in this tab and clear on reload.</footer>
+</main><script src="check.js"></script><script src="app.js"></script></body></html>
